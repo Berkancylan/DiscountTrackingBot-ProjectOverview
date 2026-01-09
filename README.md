@@ -40,3 +40,5 @@ The application follows a clean, modular structure:
 2.  **Logic Controller:** The "brain" that compares new data with database records to decide if an alert is needed.
 3.  **Messenger Service:** Manages the communication flow between the bot and the Telegram API.
 
+
+<img width="497" height="793" alt="image" src="https://github.com/user-attachments/assets/1915c016-b319-406a-8ddb-7d4b778037ed" />
